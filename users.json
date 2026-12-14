@@ -1,0 +1,14 @@
+[
+    {
+        "username": "admin",
+        "salt": "b74c04392f868683c90d4b801ea961bc",
+        "password_hash": "770a3d7e2daca8d02e0fe2ca5931e125847f99b6bac430dc1bd0c58efb776a7a",
+        "role": "admin"
+    },
+    {
+        "username": "kasir",
+        "salt": "0e52f12b523deca8bc2808de75c5fd12",
+        "password_hash": "b514b96f14aac88d116057531a673d0c0994c64922007af0296eae16f4d8d440",
+        "role": "kasir"
+    }
+]

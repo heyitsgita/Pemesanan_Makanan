@@ -1,0 +1,10 @@
+[
+    {
+        "id_menu": "MK001",
+        "nama": "nasi goreng",
+        "kategori": "makanan",
+        "harga": 15000,
+        "stok": 4,
+        "porsi": "1"
+    }
+]

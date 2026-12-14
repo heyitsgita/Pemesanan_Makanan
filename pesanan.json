@@ -1,0 +1,15 @@
+[
+    {
+        "id_pesanan": "PSN001",
+        "nama_pelanggan": "GITA",
+        "status": "DIPROSES",
+        "waktu_pesan": "2026-12-01 03:07:07",
+        "detail": [
+            {
+                "id_menu": "MK001",
+                "jumlah": 1,
+                "harga_satuan": 15000
+            }
+        ]
+    }
+]
